@@ -1,4 +1,4 @@
-Eren Beşir Acar - 20232905065
+Alp Akdağ - 20241604054
 # COMP301 – gRPC Product Service (Student Starter)
 
 This repository is the starter project for the COMP301 gRPC / Protocol Buffers laboratory.
